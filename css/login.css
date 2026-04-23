@@ -1,0 +1,70 @@
+.login{
+    font-family: "Noto Sans Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    margin: 100px;
+    margin-left: 300px;
+    margin-right: 300px;
+    padding: 50px;
+    border: 1px solid var(--black);
+    border-radius: 20px;
+}
+
+.login > h1{
+    margin-left: 100px;
+}
+
+.loginForm{
+    display: flex;
+    justify-content: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 20px 150px;
+    padding: 50px 50px;
+    padding-bottom: 150px;
+    background-color: var(--first-color);
+}
+
+.loginForm > p{
+    color: var(--white);
+    font-family: "LXGW WenKai Mono TC", monospace;
+}
+
+.loginForm > input{
+    margin-top: 10px;
+    margin-bottom: 2px;
+}
+
+.log-btn{
+    margin-top: 10px;
+    padding: 5px 15px;
+    border-radius: 5px;
+    border: 1px solid black;
+    background-color: var(--sec-color);
+}
+
+.log-btn:hover{
+    background-color: var(--white);
+}
+
+.log-btn:active{
+    background-color: var(--grey);
+}
+
+.reg-to-log {
+    text-decoration: none;
+    color: var(--third-color);
+    font-family: "Noto Sans Mono", monospace;
+}
+
+.reg-to-log:hover{
+    color: var(--white);
+    transition: color 0.2s;
+}
+
+.reg-to-log:active{
+    color: var(--grey);
+    transition: color 0.2s;
+}

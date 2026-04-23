@@ -1,0 +1,321 @@
+@import url('https://fonts.googleapis.com/css2?family=LXGW+WenKai+Mono+TC&family=Noto+Sans+Mono:wght@100..900&family=Rubik+Burned&display=swap');
+
+:root{
+    --first-color: #FFA940;
+    --first-background-color: #FFC073;
+    --sec-color: #FFC700;
+    --sec-background-color: #FFE073;
+    --third-color: #A60C00;
+    --third-background-color: #FF7D73;
+    --black: #000;
+    --grey: #5f5f5f;
+    --white: #ffffff;
+}
+
+body{
+    margin: 0;
+}
+
+.main{
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr;
+}
+
+.bar-visible{
+    width: 200px;
+    height: 880px;
+    border: 1px solid var(--black);
+    padding: 10px;
+    background-color: var(--sec-color);
+    
+}
+
+.tasks{
+    padding: 10px;
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+}
+
+.task{
+    display: flex;
+    width: 150px;
+    height: 15px;
+    padding: 10px;
+    box-shadow: 0px 0px 0px 5px var(--grey);
+    border-radius: 3px;
+    margin: 7px;
+    background-color: rgb(128, 128, 128);
+    color: var(--white);
+    font-family: "LXGW WenKai Mono TC", monospace;
+    font-size: 15px;
+    font-weight: 100;
+    cursor: pointer;
+    user-select: none;
+}
+
+.task:hover{
+    background-color: rgb(118, 117, 117);
+    box-shadow: 0px 0px 0px 5px var(--grey);
+    color: gainsboro;
+}
+
+.task:active{
+    color: rgb(174, 173, 173);
+    background-color: rgb(67, 66, 66);
+    box-shadow: 0px 0px 0px 5px rgb(65, 65, 65);
+}
+
+.bar{
+    padding: 10px;
+    width: 70px;
+    height: 880px;
+    border: 1px solid var(--black);
+    background-color: var(--sec-color);
+}
+
+.tasks-hidden{
+    padding: 10px;
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+}
+
+.task-hidden{
+    width: 15px;
+    height: 15px;
+    padding: 10px;
+    box-shadow: 0px 0px 0px 5px var(--grey);
+    border-radius: 3px;
+    margin: 7px;
+    background-color: rgb(128, 128, 128);
+    color: var(--white);
+    font-family: "LXGW WenKai Mono TC", monospace;
+    font-size: 15px;
+    font-weight: 100;   
+    cursor: pointer;
+    user-select: none;
+}
+
+.task-hidden:hover{
+    color: gainsboro;
+    background-color: rgb(118, 117, 117);
+    box-shadow: 0px 0px 0px 5px rgb(85, 84, 84);
+}
+
+.task-hidden:active{
+    color: rgb(174, 173, 173);
+    background-color: rgb(67, 66, 66);
+    box-shadow: 0px 0px 0px 5px rgb(65, 65, 65);
+}
+
+.asIcToDo{
+    user-select: none;
+    width: 50px;
+    height: 50px;
+    border: 1px solid var(--black);
+    border-radius: 10px;
+    background-color: rgb(234, 234, 234);
+    margin: 10px;
+}
+
+.asIcToDo:hover{
+    box-shadow: 0px 0px 0px 5px rgba(178, 145, 67, 0.5);
+}
+
+.list{
+    border-radius: 10px;
+    margin-top: 50px;
+    border: 1px solid grey;
+    width: 500px;
+    height: 700px;
+    justify-content: space-around;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.menu-block{
+    display: flex;
+    justify-content: center;
+}
+
+.disabled{
+    pointer-events: none;
+}
+
+.photo-menu{
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-btn{
+    margin-top: 25px;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.exit-btn{
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: coral;
+    color: rgb(132, 132, 132);
+    text-decoration: none;
+    margin-top: 5px;
+    transform: translateX(-102px);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.45s ease-in-out;
+    pointer-events: none;
+}
+
+.profile-btn{
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: coral;
+    color: rgb(132, 132, 132);
+    text-decoration: none;
+    margin-top: 5px;    
+    transform: translateX(102px);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.45s ease-in-out;
+}
+
+.show{
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateX(0px);
+}
+
+.planned{
+    width: 200px;
+    height: 500px;
+}
+
+.past{
+    width: 200px;
+    height: 500px;
+}
+.today{
+    width: 200px;
+    height: 500px;
+}
+
+.add-btn{
+    width: 20px;
+    height: 20px;
+    margin: 20px;
+    margin-left: 220px;
+    padding: 2px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: azure;
+    font-family: "Rubik Burned", system-ui;
+    font-size: 17px;
+    font-weight: 900;
+    background-color: greenyellow;
+    user-select: none;
+    cursor: pointer;
+}
+.add-btn:active{
+    background-color: rgb(102, 168, 4);
+    color: rgb(176, 176, 176);
+}
+
+.add{
+    text-align: right;
+}
+
+.today li, .planned li, .past li {
+    user-select: none;
+    -webkit-user-select: none;
+    list-style: none; 
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.datelist {
+    margin-left: auto;
+    font-size: 0.8em;
+    color: gray;
+}
+
+.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    display: none;
+
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0,0,0,0.5);
+    z-index: 9999;
+}
+
+.popup-box {
+    background: #ffb3b3;
+    padding: 20px;
+    border-radius: 15px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.popup-box button {
+    margin: 8px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#deleteBtn {
+    background: #ff4d4d;
+    color: var(--white);
+}
+
+#editBtn {
+    background: #ffa64d;
+}
+
+#saveBtn {
+    background: #4CAF50;
+    color: var(--white);
+}
+
+#closeBtn {
+    background: gray;
+    color: var(--white);
+}
+
+.edit-area {
+    display: none;
+    margin-top: 10px;
+}

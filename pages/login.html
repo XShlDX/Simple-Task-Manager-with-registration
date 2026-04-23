@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO LIST</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="body-log">
+    <div class="login">
+        <h1>Кіру</h1>
+        <form class="loginForm" action="../php/auth.php?action=login" method="POST">
+            <span>
+                <a href="../index.html" class="exit"><</a>
+
+                <p>Логиніңізді енгізіңіз:</p>
+                <input type="text" name="login" placeholder="Login"/>
+
+                <p>Құпия сөзіңізді енгізіңіз:</p>
+                <input type="password" name="password" placeholder="Password"/>
+
+                <input type="submit" value="Enter" class="log-btn"/>
+
+                <a href="register.html" class="reg-to-log">Тіркеу</a>
+            </span>
+        </form>
+    </div>
+</body>
+</html>
